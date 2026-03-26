@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raw & Real | Premium Social Media Agency</title>
+    <meta name="description" content="Helping brands grow with authentic content & strategy. Raw & Real is a high-end social media marketing agency.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">RAW <span>&</span> REAL</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact" class="nav-cta">Let's Talk</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="ri-menu-4-line"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content" data-aos="fade-up">
+                <h1>We Make Brands <br><span class="highlight">Raw & Real.</span></h1>
+                <p>Helping modern brands grow with authentic content, data-driven strategy, and unapologetic identity.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get Started</a>
+                    <a href="#work" class="btn btn-outline">View Work <i class="ri-arrow-right-line"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-padding">
+            <div class="container about-grid">
+                <div class="about-text" data-aos="fade-right">
+                    <h2>Anti-Ordinary.<br>Pro-Results.</h2>
+                    <p>We are a boutique social media and digital marketing agency built for brands that refuse to blend in. We strip away the corporate fluff to uncover what makes your brand uniquely human.</p>
+                    <p>Authenticity isn't a buzzword for us; it's our entire strategy.</p>
+                </div>
+                <div class="about-stats" data-aos="fade-left">
+                    <div class="stat-box">
+                        <i class="ri-fire-line"></i>
+                        <h3>100M+</h3>
+                        <p>Organic Impressions</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="ri-vip-diamond-line"></i>
+                        <h3>50+</h3>
+                        <p>Premium Brands</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services section-padding">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2>Our Expertise</h2>
+                    <p>End-to-end digital dominance.</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                        <i class="ri-smartphone-line"></i>
+                        <h3>Social Media Management</h3>
+                        <p>Community building, platform growth, and daily engagement strategies.</p>
+                    </div>
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                        <i class="ri-camera-lens-line"></i>
+                        <h3>Content Creation</h3>
+                        <p>High-end video, photography, and copywriting that stops the scroll.</p>
+                    </div>
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                        <i class="ri-line-chart-line"></i>
+                        <h3>Paid Ads Strategy</h3>
+                        <p>Data-driven targeted campaigns across Meta, TikTok, and Google.</p>
+                    </div>
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                        <i class="ri-fingerprint-line"></i>
+                        <h3>Branding & Identity</h3>
+                        <p>Visual systems and brand voices engineered for the modern web.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="work" class="work section-padding">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2>Selected Work</h2>
+                    <p>Results that speak for themselves.</p>
+                </div>
+                <div class="work-grid">
+                    <div class="work-item" data-aos="fade-up">
+                        <img src="https://images.unsplash.com/photo-1600607686527-6fb886090705?auto=format&fit=crop&q=80&w=800&grayscale" alt="Project 1">
+                        <div class="work-overlay">
+                            <h3>Aura Cosmetics</h3>
+                            <p>Brand Identity & Social</p>
+                        </div>
+                    </div>
+                    <div class="work-item" data-aos="fade-up" data-aos-delay="100">
+                        <img src="https://images.unsplash.com/photo-1541535881962-3bb380b08458?auto=format&fit=crop&q=80&w=800&grayscale" alt="Project 2">
+                        <div class="work-overlay">
+                            <h3>Vanguard Apparel</h3>
+                            <p>Content Creation</p>
+                        </div>
+                    </div>
+                    <div class="work-item" data-aos="fade-up" data-aos-delay="200">
+                        <img src="https://images.unsplash.com/photo-1551201155-257a0dae405f?auto=format&fit=crop&q=80&w=800&grayscale" alt="Project 3">
+                        <div class="work-overlay">
+                            <h3>Lumina Tech</h3>
+                            <p>Paid Ads Strategy</p>
+                        </div>
+                    </div>
+                    <div class="work-item" data-aos="fade-up" data-aos-delay="300">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=800&grayscale" alt="Project 4">
+                        <div class="work-overlay">
+                            <h3>Minimal Spaces</h3>
+                            <p>Full Management</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials section-padding">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2>Client Words</h2>
+                </div>
+                <div class="testimonial-slider" data-aos="fade-up">
+                    <div class="testimonial-card">
+                        <i class="ri-double-quotes-l"></i>
+                        <p>"Raw & Real completely transformed our digital presence. Our engagement skyrocketed by 300% in just two months."</p>
+                        <h4>Sarah Jenkins</h4>
+                        <span>CMO, Aura Cosmetics</span>
+                    </div>
+                    <div class="testimonial-card">
+                        <i class="ri-double-quotes-l"></i>
+                        <p>"Finally, an agency that gets it. No corporate BS, just incredible content and real ROI. Worth every penny."</p>
+                        <h4>David Chen</h4>
+                        <span>Founder, Vanguard Apparel</span>
+                    </div>
+                    <div class="testimonial-card">
+                        <i class="ri-double-quotes-l"></i>
+                        <p>"Their eye for design and strategic mindset sets them apart from any other agency we've worked with."</p>
+                        <h4>Elena Rostova</h4>
+                        <span>Director, Lumina Tech</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="pricing section-padding">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2>Investment</h2>
+                    <p>Transparent pricing for serious growth.</p>
+                </div>
+                <div class="pricing-grid">
+                    <div class="price-card" data-aos="fade-up" data-aos-delay="100">
+                        <h3>Essential</h3>
+                        <div class="price"><span>$</span>1,500<span>/mo</span></div>
+                        <ul>
+                            <li><i class="ri-check-line"></i> 12 Posts per month</li>
+                            <li><i class="ri-check-line"></i> Basic Community Management</li>
+                            <li><i class="ri-check-line"></i> Monthly Reporting</li>
+                            <li class="disabled"><i class="ri-close-line"></i> Paid Ads Management</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline">Choose Plan</a>
+                    </div>
+                    <div class="price-card popular" data-aos="fade-up" data-aos-delay="200">
+                        <div class="badge">Most Popular</div>
+                        <h3>Growth</h3>
+                        <div class="price"><span>$</span>3,000<span>/mo</span></div>
+                        <ul>
+                            <li><i class="ri-check-line"></i> 20 Posts + 4 Reels</li>
+                            <li><i class="ri-check-line"></i> Pro Community Management</li>
+                            <li><i class="ri-check-line"></i> Paid Ads Management</li>
+                            <li><i class="ri-check-line"></i> Bi-weekly Strategy Calls</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary">Choose Plan</a>
+                    </div>
+                    <div class="price-card" data-aos="fade-up" data-aos-delay="300">
+                        <h3>Premium</h3>
+                        <div class="price"><span>$</span>5,500<span>/mo</span></div>
+                        <ul>
+                            <li><i class="ri-check-line"></i> Daily Posting & Stories</li>
+                            <li><i class="ri-check-line"></i> Full Content Production</li>
+                            <li><i class="ri-check-line"></i> Advanced Funnel Strategy</li>
+                            <li><i class="ri-check-line"></i> Dedicated Account Manager</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline">Choose Plan</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding">
+            <div class="container contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <h2>Let's build something real.</h2>
+                    <p>Ready to disrupt your industry? Drop us a line and let's talk strategy.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="ri-instagram-line"></i></a>
+                        <a href="#"><i class="ri-twitter-x-line"></i></a>
+                        <a href="#"><i class="ri-linkedin-fill"></i></a>
+                        <a href="#"><i class="ri-dribbble-line"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Replace 'YOUR_FORM_ID' with your actual Formspree ID -->
+                <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-aos="fade-left">
+                    <div class="input-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="input-group">
+                        <select name="budget" required>
+                            <option value="" disabled selected>Select Budget</option>
+                            <option value="1.5k-3k">$1,500 - $3,000</option>
+                            <option value="3k-5k">$3,000 - $5,500</option>
+                            <option value="5k+">$5,500+</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <textarea name="message" rows="5" placeholder="Tell us about your brand..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">RAW <span>&</span> REAL</div>
+            <p>&copy; 2024 Raw & Real Agency. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
